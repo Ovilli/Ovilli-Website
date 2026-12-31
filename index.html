@@ -3,219 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ovilli</title>
-    <meta name="description" content="Ovilli — a few things I built.">
+    <title>Maxim Zlatin (Ovilli)</title>
+    <meta name="description" content="I’m Maxim Zlatin, online Ovilli. I take games apart and build the tools I was missing. Student from Berlin, looking for dual study or an Ausbildung in IT from September 2027.">
     <link rel="canonical" href="https://ovilli.de/">
-    <meta property="og:title" content="Ovilli">
-    <meta property="og:description" content="A few things I built.">
+    <link rel="alternate" hreflang="en" href="https://ovilli.de/">
+    <link rel="alternate" hreflang="de" href="https://ovilli.de/de.html">
+    <meta property="og:title" content="Maxim Zlatin (Ovilli)">
+    <meta property="og:description" content="I take games apart and build the tools I was missing.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ovilli.de">
+    <meta property="og:url" content="https://ovilli.de/">
+    <meta property="og:image" content="https://ovilli.de/assets/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Maxim Zlatin, Ovilli online. I take games apart and build the tools I was missing.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#11130d">
-    <meta name="color-scheme" content="dark light">
-    <link rel="icon" href="assets/olives-on-white-removebg-preview.png" type="image/png">
+    <meta name="theme-color" content="#474e06">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="depth-scene" aria-hidden="true">
-        <span class="depth-layer depth-far"></span>
-        <span class="depth-layer depth-mid"></span>
-        <span class="depth-layer depth-near"></span>
-    </div>
-    <img class="corner-olive" src="assets/olives-on-white-removebg-preview.png" alt="" aria-hidden="true" width="40" height="40">
-    <main class="page">
-        <header class="intro">
-            <button class="mark-button" type="button" aria-label="Leave a note with the olive" aria-describedby="mark-note">
-                <span class="mark-note" id="mark-note" aria-live="polite">i was here. <span id="olive-count">0</span></span>
-                <img class="mark" src="assets/olives-on-white-removebg-preview.png" alt="Olive branch" width="80" height="80">
-            </button>
-            <h1>Ovilli</h1>
-            <p>I make things, mostly around games.</p>
-            <p>Mostly tools I wanted to exist.</p>
-            <p class="now"><span>now:</span> <a id="latest-commit" href="#built-title">looking for a recent commit</a></p>
-        </header>
-
-        <section aria-labelledby="built-title">
-            <h2 id="built-title">Things I’ve made</h2>
-            <div class="projects">
-                <a class="project" href="https://rsmm.me" aria-label="Ravenswatch Mod Manager — mod tool. Install mods without moving files around."><strong>Ravenswatch Mod Manager</strong><em class="project-type">mod tool</em><span>install mods without moving files around</span></a>
-                <a class="project" href="https://github.com/ovilli/yabranked" aria-label="YAB Ranked — web app. A ranked ladder for a Minecraft bingo game."><strong>YAB Ranked</strong><em class="project-type">web app</em><span>a ranked ladder for a Minecraft bingo game</span></a>
-                <!-- <a class="project" href="https://ovilli.github.io/Orbit/"><strong>Orbit</strong><span>a Minecraft launcher</span></a> -->
-                <a class="project" href="https://github.com/ovilli/DecoderJpeg" aria-label="JPEG Decoder — C. Written from scratch in C."><strong>JPEG Decoder</strong><em class="project-type">C</em><span>written from scratch in C</span></a>
-                <a class="project" href="https://github.com/ovilli/LANGuard" aria-label="LANGuard — Minecraft mod. A whitelist for Minecraft LAN worlds."><strong>LANGuard</strong><em class="project-type">Minecraft mod</em><span>a whitelist for Minecraft LAN worlds</span></a>
+    <header>
+        <div class="bar">
+            <h1><svg class="logo" viewBox="15 0 2286 752" role="img" aria-label="Ovilli">
+                <g transform="matrix(1 0 0 -1 0 739)">
+                    <circle cx="368" cy="340" r="353"/>
+                    <path transform="translate(734)" d="M519 490 347 0H190L7 490H172L292 120H243L359 490Z"/>
+                    <path transform="translate(1260)" d="M212 0H49V490H212ZM37 645Q37 688 63 713Q88 739 131 739Q173 739 199 713Q224 688 224 645Q224 604 199 578Q173 553 131 553Q88 553 63 578Q37 604 37 645Z"/>
+                    <path transform="translate(1521)" d="M201 -5Q161 -5 126 11Q91 26 69 61Q48 96 48 154V681H209V211Q209 173 222 163Q234 152 256 152V-1Q247 -3 230 -4Q214 -5 201 -5Z"/>
+                    <path transform="translate(1799)" d="M201 -5Q161 -5 126 11Q91 26 69 61Q48 96 48 154V681H209V211Q209 173 222 163Q234 152 256 152V-1Q247 -3 230 -4Q214 -5 201 -5Z"/>
+                    <path transform="translate(2077)" d="M212 0H49V490H212ZM37 645Q37 688 63 713Q88 739 131 739Q173 739 199 713Q224 688 224 645Q224 604 199 578Q173 553 131 553Q88 553 63 578Q37 604 37 645Z"/>
+                    <circle class="pimento" cx="368" cy="340" r="145"/>
+                </g>
+            </svg> is me, Maxim&nbsp;Zlatin.</h1>
+            <nav aria-label="Contact">
+                <a href="mailto:ovilli@ovilli.de?subject=Hackathon">ovilli@ovilli.de</a>
+                <a href="https://github.com/ovilli">GitHub</a>
+                <a href="https://modrinth.com/user/Ovilli">Modrinth</a>
+                <a href="de.html" lang="de" hreflang="de">Deutsch</a>
+            </nav>
+        </div>
+        <div class="intro">
+            <div>
+                <p>I take games apart and build the tools I was missing. I’m a student from Berlin. At school I learn Latin and Ancient Greek, at home C and Kotlin. My laptop’s fans run on a driver I forked.</p>
+                <p><strong>I’m looking for dual study or an Ausbildung in IT from September 2027.</strong> Here’s <a href="assets/Maxim-Zlatin-CV.pdf">my CV</a>. I’m up for hackathons too.</p>
             </div>
-        </section>
+            <dl>
+                <dt>School</dt><dd>Abitur 2027, CS major, 13 of 15 points</dd>
+                <dt>I code in</dt><dd>Python, C, Java, Kotlin, Lua, JavaScript</dd>
+                <dt>I work with</dt><dd>Linux, Git, Docker, Godot, Ghidra</dd>
+                <dt>I speak</dt><dd>German, English, Russian</dd>
+                <dt>Contest</dt><dd>15th of 200, Hidden Gems 2026</dd>
+            </dl>
+        </div>
+    </header>
 
-        <section class="contact" aria-labelledby="elsewhere-title">
-            <h2 id="elsewhere-title">Elsewhere</h2>
-            <div class="links">
-                <a href="mailto:ovilli@ovilli.de">ovilli@ovilli.de</a>
-                <a href="https://github.com/ovilli">github.com/ovilli</a>
-            </div>
-        </section>
-
-        <footer>
-            <p>Private page by Ovilli, Germany. No cookies, no analytics, no ads.</p>
-            <p class="ambient-count" aria-live="polite">background notes: <span id="background-count">0</span></p>
-        </footer>
+    <main>
+        <table>
+            <thead>
+                <tr><th scope="col">Things I’ve made</th><th scope="col">What it is</th><th scope="col">My part</th><th scope="col">Made with</th><th scope="col">Year</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row"><a href="https://rsmm.me">Ravenswatch Mod Manager</a></th><td>One-click mods for a game without mod support. 3,500+ downloads.</td><td>Main developer</td><td>Python, Lua, C++</td><td>2026</td></tr>
+                <tr><th scope="row"><a href="https://github.com/Ovilli/fluidwall">Fluid Wallpaper</a></th><td>A desktop that behaves like wet paint. Claude wrote the code.</td><td>Idea and direction</td><td>C, OpenGL</td><td>2026</td></tr>
+                <tr><th scope="row">YAB Ranked</th><td>Ranked Minecraft bingo, new server per match. Not public yet.</td><td>Solo</td><td>Kotlin, Docker</td><td>2026</td></tr>
+                <tr><th scope="row"><a href="https://github.com/ovilli/DecoderJpeg">JPEG Decoder</a></th><td>Opens a JPEG byte by byte, no image libraries.</td><td>Team</td><td>C</td><td>2026</td></tr>
+                <tr><th scope="row"><a href="https://github.com/Ovilli/SoftwareProject">Tactix</a></th><td>Chess with dice, playable online.</td><td>Team of two</td><td>Godot</td><td>2026</td></tr>
+                <tr><th scope="row"><a href="https://modrinth.com/mod/koifish">Koifish</a></th><td>Minecraft needed koi.</td><td>Main developer</td><td>Java</td><td>2025</td></tr>
+                <tr><th scope="row"><a href="https://modrinth.com/mod/safepearl">SafePearl</a></th><td>Stops the ender pearl throw that would kill you.</td><td>Solo</td><td>Java</td><td>2025</td></tr>
+                <tr><th scope="row"><a href="https://github.com/ovilli/LANGuard">LANGuard</a></th><td>A bouncer for Minecraft LAN worlds.</td><td>Main developer</td><td>Java</td><td>2025</td></tr>
+                <tr><th scope="row"><a href="https://modrinth.com/mod/boat-horn">Boat Horn</a></th><td>Honk.</td><td>Solo</td><td>Java</td><td>2025</td></tr>
+            </tbody>
+        </table>
     </main>
-    <script>
-        const latestCommit = document.querySelector('#latest-commit');
-        const markButton = document.querySelector('.mark-button');
-        const oliveCount = document.querySelector('#olive-count');
-        const backgroundCount = document.querySelector('#background-count');
-        const oliveCooldown = 3000;
-        const backgroundCooldown = oliveCooldown;
-        let clicks = 0;
-        let backgroundClicks = 0;
-        let lastBackgroundNote = 0;
-
-        try {
-            clicks = Number.parseInt(localStorage.getItem('ovilli-olive-clicks'), 10) || 0;
-            backgroundClicks = Number.parseInt(localStorage.getItem('ovilli-background-clicks'), 10) || 0;
-        } catch {
-            // Private browsing and strict privacy settings can disable storage.
-        }
-
-        oliveCount.textContent = clicks;
-        backgroundCount.textContent = backgroundClicks;
-
-        markButton.addEventListener('click', () => {
-            if (markButton.disabled) return;
-
-            clicks += 1;
-            oliveCount.textContent = clicks;
-            try {
-                localStorage.setItem('ovilli-olive-clicks', clicks);
-            } catch {
-                // The interaction still works when storage is unavailable.
-            }
-            markButton.classList.add('is-noted');
-            markButton.classList.add('is-cooling');
-            markButton.disabled = true;
-
-            setTimeout(() => {
-                markButton.disabled = false;
-                markButton.classList.remove('is-cooling');
-            }, oliveCooldown);
-        });
-
-        const commitRequest = new AbortController();
-        const commitTimeout = setTimeout(() => commitRequest.abort(), 6000);
-
-        fetch('https://api.github.com/users/Ovilli/events/public?per_page=100', { signal: commitRequest.signal })
-            .then(response => response.ok ? response.json() : Promise.reject())
-            .then(events => {
-                const push = events.find(event => event.type === 'PushEvent' && event.payload.head);
-                if (!push) throw new Error('No recent public commits');
-
-                return fetch(`https://api.github.com/repos/${push.repo.name}/commits/${push.payload.head}`, { signal: commitRequest.signal })
-                    .then(response => response.ok ? response.json() : Promise.reject())
-                    .then(commit => {
-                        latestCommit.href = commit.html_url;
-                        const message = commit.commit.message.split('\n')[0];
-                        latestCommit.textContent = message;
-                        latestCommit.title = message;
-                    });
-            })
-            .catch(() => {
-                latestCommit.href = '#built-title';
-                latestCommit.textContent = 'projects';
-            })
-            .finally(() => clearTimeout(commitTimeout));
-
-        const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-        if (!reducedMotion) {
-            let fluidX = 0;
-            let fluidY = 0;
-            let fluidRotation = 0;
-            let targetFluidX = 0;
-            let targetFluidY = 0;
-            let targetFluidRotation = 0;
-
-            const chooseFluidPosition = () => {
-                targetFluidX = (Math.random() - .5) * 8;
-                targetFluidY = (Math.random() - .5) * 6;
-                targetFluidRotation = (Math.random() - .5) * 5;
-                setTimeout(chooseFluidPosition, 7000 + Math.random() * 7000);
-            };
-
-            const driftFluid = () => {
-                fluidX += (targetFluidX - fluidX) * .012;
-                fluidY += (targetFluidY - fluidY) * .012;
-                fluidRotation += (targetFluidRotation - fluidRotation) * .012;
-                document.documentElement.style.setProperty('--fluid-x', `${fluidX}%`);
-                document.documentElement.style.setProperty('--fluid-y', `${fluidY}%`);
-                document.documentElement.style.setProperty('--fluid-rotate', `${fluidRotation}deg`);
-                document.documentElement.style.setProperty('--far-x', `${-1 + fluidX * .25}%`);
-                document.documentElement.style.setProperty('--far-y', `${2 + fluidY * .2}%`);
-                document.documentElement.style.setProperty('--far-r', `${fluidRotation * .25}deg`);
-                document.documentElement.style.setProperty('--mid-x', `${2 + fluidX * .6}%`);
-                document.documentElement.style.setProperty('--mid-y', `${-2 + fluidY * .55}%`);
-                document.documentElement.style.setProperty('--mid-r', `${-3 + fluidRotation * .55}deg`);
-                document.documentElement.style.setProperty('--near-x', `${-2 + fluidX}%`);
-                document.documentElement.style.setProperty('--near-y', `${1 + fluidY * .9}%`);
-                document.documentElement.style.setProperty('--near-r', `${4 + fluidRotation}deg`);
-                requestAnimationFrame(driftFluid);
-            };
-
-            chooseFluidPosition();
-            driftFluid();
-        }
-
-        addEventListener('click', event => {
-            if (event.target.closest('a, button')) return;
-
-            const now = Date.now();
-            if (now - lastBackgroundNote < backgroundCooldown) return;
-            lastBackgroundNote = now;
-
-            backgroundClicks += 1;
-            backgroundCount.textContent = backgroundClicks;
-            try {
-                localStorage.setItem('ovilli-background-clicks', backgroundClicks);
-            } catch {
-                // The counter can remain session-only when storage is unavailable.
-            }
-
-            if (reducedMotion) return;
-
-            const pulse = document.createElement('span');
-            pulse.className = 'background-pulse';
-            pulse.style.setProperty('--pulse-x', `${event.clientX}px`);
-            pulse.style.setProperty('--pulse-y', `${event.clientY}px`);
-            document.body.append(pulse);
-            pulse.addEventListener('animationend', () => pulse.remove(), { once: true });
-        });
-
-        if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reducedMotion) {
-            let x = 0;
-            let y = 0;
-            let targetX = 0;
-            let targetY = 0;
-
-            addEventListener('pointermove', event => {
-                targetX = (event.clientX / innerWidth - .5) * 8;
-                targetY = (event.clientY / innerHeight - .5) * 6;
-                document.documentElement.style.setProperty('--noise-x', `${event.clientX}px`);
-                document.documentElement.style.setProperty('--noise-y', `${event.clientY}px`);
-            });
-
-            const followPointer = () => {
-                x += (targetX - x) * .045;
-                y += (targetY - y) * .045;
-                document.documentElement.style.setProperty('--ambient-x', `${x}%`);
-                document.documentElement.style.setProperty('--ambient-y', `${y}%`);
-                document.documentElement.style.setProperty('--fluid-tilt-x', `${x * .18}deg`);
-                document.documentElement.style.setProperty('--fluid-tilt-y', `${y * .18}deg`);
-                document.documentElement.style.setProperty('--light-x', `${50 + x * 2}%`);
-                document.documentElement.style.setProperty('--light-y', `${40 + y * 2}%`);
-                requestAnimationFrame(followPointer);
-            };
-
-            followPointer();
-        }
-    </script>
 </body>
 </html>
